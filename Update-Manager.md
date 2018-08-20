@@ -41,3 +41,6 @@ public class UpdateMethods : MonoBehaviour, IUpdate, ILateUpdate, IFixedUpdate
 ```
 
 Of course, you don't have to remove it in OnDisable. This gives you a bit more control over how Update is called and can even be called on disabled objects if you choose to do so. But it's very important to clean up after yourself!
+
+## Define
+The Update Manager will automatically add a define to your project. The define it adds is `HERTZLIB_UPDATE_MANAGER` and can then be used by scripts to automatically adapt if it's present. Right now, my other asset [Gold Player](https://github.com/Hertzole/gold-player) uses it to automatically use the Update Manager if it's present.
